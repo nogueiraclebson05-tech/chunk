@@ -1,0 +1,12 @@
+{
+  "block.chunkmod.chunk_destroyer": "Destruidor de Chunk",
+  "screen.chunkmod.energy": "Energia: %s%%",
+  "screen.chunkmod.progress": "Progresso: %s%%",
+  "screen.chunkmod.status": "Status: %s",
+  "screen.chunkmod.status.0": "Trabalhando",
+  "screen.chunkmod.status.1": "Sem energia",
+  "screen.chunkmod.status.2": "Inventário cheio!",
+  "screen.chunkmod.status.3": "Chunk concluída",
+  "screen.chunkmod.energy_tooltip": "%s / %s FE",
+  "screen.chunkmod.progress_tooltip": "%s%% da chunk processada"
+}
